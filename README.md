@@ -19,7 +19,7 @@
 
 | Project | What it is |
 |---|---|
-| **AquaScale** (capstone) | Water utility platform for a property developer: GPS-geotagged meter reading, OCR-assisted payment verification and automated billing across 12 subdivisions. Built with .NET 8, Vite and Supabase |
+| **AquaScale** (capstone) | Water utility platform for Charles Builders Group of Companies: GPS-geotagged meter reading, OCR-assisted payment verification and automated billing across 12 subdivisions in Cavite. Built with .NET 8, Vite and Supabase |
 | **Project Torii** | CMS for UST's Thomasian Nihon Kyoukai. I designed and built the frontend and parts of the backend. Built with Laravel and Vue |
 
 ### Personal projects
