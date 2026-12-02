@@ -34,6 +34,7 @@
 |---|---|
 | [Route Planner](https://graphhopper-route-planner.vercel.app/) | Multi-stop trips with travel-mode, gas-cost and calorie estimates (GraphHopper API) |
 | [IPAtlas](https://github.com/NazhRomar/ipatlas) | Flask app for IP geolocation and network mapping (IT26210 final project) |
+| [AniDex](https://github.com/NazhRomar/AniDex) | Anime discovery and tracking site with watch lists, history and an admin dashboard. ASP.NET MVC 5, AngularJS, MySQL (ITELEC1C) |
 | [CPU Scheduling Simulator](https://nazhromar.github.io/ICS26012_Operating-Systems-Final-Project/) | Non-preemptive scheduling simulator with Gantt charts (ICS26012 group project) |
 
 ### Reach me
