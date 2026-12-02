@@ -20,13 +20,13 @@
 | [Multi Quiz App](https://multi-quiz-app.vercel.app/) | Offline study PWA: 31 quizzes, 1,130 questions across my courses |
 | [Gacha Checklist](https://nazhromar.github.io/Gacha-Checklist-PWA/) | Daily, weekly and monthly task tracker for HoYoverse games |
 | [Lens Log](https://github.com/NazhRomar/lens-log) | Android contact lens tracker, fully offline, no account needed |
-| [Project Torii](https://github.com/NazhRomar/Project-Torii) | Laravel/Vue CMS for UST's Thomasian Nihon Kyoukai |
 
 ### Coursework
 | Project | What it does |
 |---|---|
 | [Route Planner](https://graphhopper-route-planner.vercel.app/) | Multi-stop trips with travel-mode, gas-cost and calorie estimates (GraphHopper API) |
 | [IPAtlas](https://github.com/NazhRomar/ipatlas) | Flask app for IP geolocation and network mapping (IT26210 final project) |
+| [CPU Scheduling Simulator](https://nazhromar.github.io/ICS26012_Operating-Systems-Final-Project/) | Non-preemptive scheduling simulator with Gantt charts (ICS26012 group project) |
 
 ### Reach me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nazh-arcedo/)
