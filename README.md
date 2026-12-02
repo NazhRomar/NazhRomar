@@ -14,6 +14,14 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
+### Major projects
+<sub>The source code for these is private because they were built for a client and a student organization.</sub>
+
+| Project | What it is |
+|---|---|
+| **AquaScale** (capstone) | Water utility platform for a property developer: GPS-geotagged meter reading, OCR-assisted payment verification and automated billing across 12 subdivisions. Built with .NET 8, Vite and Supabase |
+| **Project Torii** | CMS for UST's Thomasian Nihon Kyoukai. I designed and built the frontend and parts of the backend. Built with Laravel and Vue |
+
 ### Personal projects
 | Project | What it does |
 |---|---|
